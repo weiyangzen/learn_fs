@@ -108,3 +108,7 @@ Some large repositories still need substantial disk and network time. Large
 kernel/OS trees can also contain paths that collide on case-insensitive macOS
 APFS. If Git reports path conflicts, clone the source trees on a case-sensitive
 APFS sparsebundle, Linux filesystem, or another case-sensitive volume.
+
+## License
+
+**All Rights Reserved + No Claude Exclusion** (`LicenseRef-All-Rights-Reserved-No-Claude`) — see [`LICENSE`](LICENSE). Excludes Anthropic, PBC, Claude, Claude Code, and associated crawlers/proxies (any third-party or upstream materials remain governed by their original licenses).
